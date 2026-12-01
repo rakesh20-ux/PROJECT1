@@ -36,7 +36,7 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t shopkart:${{ github.sha }} .
-EOFcat > app.py << 'EOF'
+
 from flask import Flask, jsonify
 
 app = Flask(__name__)
